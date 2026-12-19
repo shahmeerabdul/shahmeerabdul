@@ -3,4 +3,4 @@
 
 
 ##  About Me  
-I design systems and build solutions that actually scale.
+swe
